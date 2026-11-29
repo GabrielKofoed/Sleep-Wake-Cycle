@@ -75,69 +75,69 @@ class Parameters_Ext:
 
     Time is expressed in seconds.
 
-            Neural parameters
-        -----------------
-        v_vm
-            Weight from MA to VLPO.
-        v_mv
-            Weight from VLPO to MA.
-        v_vH
-            Weight of homeostatic drive on VLPO.
-        v_vC
-            Weight of circadian drive on VLPO.
-        mu
-            Weight of MA firing on homeostatic drive.
+    Neural parameters
+    -----------------
+    v_vm
+        Weight from MA to VLPO.
+    v_mv
+        Weight from VLPO to MA.
+    v_vH
+        Weight of homeostatic drive on VLPO.
+    v_vC
+        Weight of circadian drive on VLPO.
+    mu
+        Weight of MA firing on homeostatic drive.
 
-        A_v
-            Constant input to VLPO.
-        A_m
-            Constant input to MA.
+    A_v
+        Constant input to VLPO.
+    A_m
+        Constant input to MA.
 
-        tau_v
-            VLPO time constant.
-        tau_m
-            MA time constant.
-        tau_h
-            Homeostatic time constant.
+    tau_v
+        VLPO time constant.
+    tau_m
+        MA time constant.
+    tau_h
+        Homeostatic time constant.
 
-        Sigmoid parameters
-        ------------------
-        Q_max
-            Maximum firing rate.
-        theta
-            Mean firing threshold.
-        sigma
-            Sigmoid slope parameter.
+    Sigmoid parameters
+    ------------------
+    Q_max
+        Maximum firing rate.
+    theta
+        Mean firing threshold.
+    sigma
+        Sigmoid slope parameter.
 
-        Circadian oscillator parameters
-        -------------------------------
-        tau_x
-        tau_y
-        tau_c
-        gamma
-        delta
+    Circadian oscillator parameters
+    -------------------------------
+    tau_x
+    tau_y
+    tau_c
+    gamma
+    delta
 
-        c1
-        c2
-        c3
+    c1
+    c2
+    c3
 
-        v_Xn
-        r
-        V_th
-            Threshold for sleep
+    v_Xn
+    r
+    V_th
+        Threshold for sleep
 
-        Photic input parameters
-        -----------------------
-        v_Xp
-        v_YY
-        v_YX
-        epsilon
+    Photic input parameters
+    -----------------------
+    v_Xp
+    v_YY
+    v_YX
+    epsilon
 
-        tau_P
-        beta
-        alpha_0
-        I_0
-        I_1
+    tau_P
+    beta
+    alpha_0
+    I_0
+    I_1
     """
 
     # ------------------------------------------------------------
@@ -254,7 +254,7 @@ def Extended(
     forced_wake = False
 ):
     """
-    Extended model of Ascending Arousal System coupled to a circadian oscillator.
+    Extended model of Ascending Arousal System coupled to a circadian oscillator [1]
 
     Parameters
     ----------
