@@ -4,6 +4,11 @@ Project in Computational Physiology. Mechanistic modelling of the sleep-wake cyc
 TITLE: Synchronization of Sleep-Patterns in the Sleep-Wake Switching Model
 
 
+>[!CAUTION]
+>The figures generated in the notebook requires a Tex installation, such as MikTex of TeX Live.
+>If Tex is not installed, running the notebook will return an error when plotting. Either have a Tex installation or remove the line 
+>`use_latex_fonts()` in the beginning of each notebook.
+
 ### References
 ##### Computational Model
 [1] Ksenia Olegovna Merkulova and Dmitrij Engelevich Postnov. “Ambient light at night causes desynchronization of rhythms in the sleep–wake switchingmodel”.
