@@ -1,3 +1,8 @@
+"""
+NOTE: Functions here are from Kofoed (2026) [2]
+"""
+
+
 import matplotlib as mpl
 from pathlib import Path
 
